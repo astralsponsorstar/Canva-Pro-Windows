@@ -1,0 +1,23 @@
+{
+  "repo": "canva-pro-windows",
+  "product": "Canva Pro",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://toolix.me/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "canva-pro",
+    "graphic-design",
+    "template-design",
+    "brand-kit",
+    "social-media-design",
+    "presentation-design",
+    "windows-desktop"
+  ],
+  "site": "toolix.me",
+  "product_title": "Canva Pro Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
